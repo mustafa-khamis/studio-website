@@ -28,7 +28,7 @@ const Hero = () => {
       
       <div className="hero-content">
         <div className="hero-bg-text" aria-hidden="true">
-          IMAGE RWANDA
+          JAF STUDIO
         </div>
         
         <div className="hero-text-content reveal-up">

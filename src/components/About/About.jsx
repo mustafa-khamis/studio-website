@@ -20,7 +20,7 @@ const About = () => {
           
           <div className="about-text">
             <p>
-              IMAGE RWANDA Studio was founded on a simple premise: every moment provides a spectacular canvas, and we are merely its curators. For over a decade, we have traveled capturing the raw, unfiltered beauty of the world and translating it into cinematic visual stories.
+              JAF Studio was founded on a simple premise: every moment provides a spectacular canvas, and we are merely its curators. For over a decade, we have traveled capturing the raw, unfiltered beauty of the world and translating it into cinematic visual stories.
             </p>
             <p>
               Our approach blends classical photographic techniques with modern digital artistry. We believe that a photograph should not just capture a moment, but evoke an emotion, tell a story, and transport the viewer to the exact second the shutter clicked.

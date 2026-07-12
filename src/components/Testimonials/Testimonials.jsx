@@ -13,7 +13,7 @@ const testimonials = [
     role: "CEO, Horizon Outdoors"
   },
   {
-    quote: "Working with IMAGE RWANDA Studio was a cinematic experience in itself. The final photos belong in a museum.",
+    quote: "Working with JAF Studio was a cinematic experience in itself. The final photos belong in a museum.",
     author: "Sarah Jenkins",
     role: "Independent Filmmaker"
   }

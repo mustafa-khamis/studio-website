@@ -52,7 +52,7 @@ const Contact = () => {
             <div className="info-block">
               <h4 className="info-title">Contact</h4>
               <p className="info-text">
-                <a href="mailto:hello@imagerwanda.com">hello@imagerwanda.com</a><br />
+                <a href="mailto:hello@jafstudio.com">hello@jafstudio.com</a><br />
                 <a href="tel:+15551234567">+1 (555) 123-4567</a>
               </p>
             </div>
