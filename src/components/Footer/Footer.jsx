@@ -7,7 +7,7 @@ const Footer = () => {
       <div className="footer-container">
         <div className="footer-top">
           <div className="footer-brand">
-            <h2 className="footer-logo">IMAGINATION</h2>
+            <h2 className="footer-logo">CYOMORO</h2>
             <p className="footer-tagline">Every Frame Tells a Story.</p>
           </div>
           
@@ -36,7 +36,7 @@ const Footer = () => {
         </div>
         
         <div className="footer-bottom">
-          <p>&copy; {new Date().getFullYear()} IMAGINATION NATURE STUDIO. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Cyomoro Videographer & Photographe. All rights reserved.</p>
           <p className="footer-credit">Designed for Excellence.</p>
         </div>
       </div>
