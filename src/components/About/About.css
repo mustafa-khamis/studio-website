@@ -1,0 +1,139 @@
+.section-padding {
+  padding: var(--spacing-xxl) 0;
+}
+
+.about-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-md);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-lg);
+  align-items: center;
+}
+
+.about-image-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 550px;
+  margin: 0 auto;
+}
+
+.about-image {
+  width: 100%;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  border-radius: 4px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+.about-badge {
+  position: absolute;
+  bottom: -20px;
+  right: -20px;
+  background-color: var(--color-forest);
+  color: var(--color-gold);
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-style: italic;
+  box-shadow: 0 10px 30px rgba(26, 38, 29, 0.2);
+}
+
+.section-title {
+  font-size: clamp(2.5rem, 4vw, 4rem);
+  margin-bottom: var(--spacing-lg);
+  color: var(--color-forest);
+}
+
+.section-title .italic-text {
+  color: var(--color-gold);
+}
+
+.about-text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-lg);
+  font-size: 1.1rem;
+  color: var(--color-charcoal);
+  opacity: 0.85;
+}
+
+.about-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-md);
+  border-top: 1px solid rgba(28, 28, 28, 0.1);
+  padding-top: var(--spacing-md);
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.stat-number {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  color: var(--color-forest);
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 500;
+  color: var(--color-stone);
+}
+
+/* Mobile Responsive */
+@media (max-width: 900px) {
+  .section-padding {
+    padding: var(--spacing-xl) 0;
+  }
+
+  .about-container {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-xl);
+  }
+  
+  .about-image-wrapper {
+    order: 2;
+  }
+  
+  .about-content {
+    order: 1;
+  }
+  
+  .about-badge {
+    width: 100px;
+    height: 100px;
+    font-size: 1.1rem;
+    bottom: -15px;
+    right: -15px;
+  }
+  
+  .about-stats {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-sm);
+  }
+  
+  .stat-item {
+    flex-direction: row;
+    align-items: center;
+    gap: var(--spacing-sm);
+  }
+  
+  .stat-number {
+    font-size: 2rem;
+    min-width: 60px;
+  }
+}
