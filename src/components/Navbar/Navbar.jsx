@@ -24,7 +24,7 @@ const Navbar = () => {
     <header className={`navbar ${scrolled ? 'scrolled' : ''}`}>
       <div className="navbar-container">
         <a href="#" className="navbar-logo">
-          CYOMORO
+          IMAGE RWANDA
         </a>
         
         <nav className={`navbar-links ${menuOpen ? 'open' : ''}`}>
